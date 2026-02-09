@@ -939,7 +939,7 @@ export default function App() {
                   <div className="bg-white p-6 rounded-2xl shadow-2xl flex flex-col items-center animate-bounce">
                      <WifiOff className="w-16 h-16 text-red-500 mb-4" />
                      <h2 className="text-2xl font-bold text-slate-800">BUS OFF STATE</h2>
-                     <p className="text-slate-500 text-center max-w-xs mt-2">Node is physically disconnected due to excessive errors (TEC > 255).</p>
+                     <p className="text-slate-500 text-center max-w-xs mt-2">Node is physically disconnected due to excessive errors (TEC &gt; 255).</p>
                   </div>
                </div>
              )}
